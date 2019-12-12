@@ -9,7 +9,7 @@ Within the ShimmerBluetooth class there is a variable called mEnableTimeStampAli
      |                        |  
 Time stamp 1             Time stamp 2
 ```
-The implementation of this can be found in the ShimmerBluetooth class as shown below:-
+The implementation of this can be found in the ShimmerBluetooth class as shown below, NOTE that due to the tight limits of the check this WILL NOT work in high transmission loss scenarios, in those cases either reduce the sampling rate to an appropriate value which minimizes transmission loss or increase the limits below:-
 ```
         /// <summary>
         /// This checks whether the time stamp has increased correctly
@@ -37,9 +37,4 @@ The implementation of this can be found in the ShimmerBluetooth class as shown b
             }
             return false;
         }
-
-
-
-
-
 ```
