@@ -1,3 +1,3 @@
      lower limit      upper limit      
----------------------------------->time
+/---------------------------------->time
 Timestamp 1      Timestamp2
