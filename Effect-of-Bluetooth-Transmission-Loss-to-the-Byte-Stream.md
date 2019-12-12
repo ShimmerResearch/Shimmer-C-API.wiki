@@ -1,11 +1,16 @@
+Data is streamed to the shimmer device as a stream of bytes, due to transmission loss, random bytes might go missing from the stream leading to malformed packets. In order to differentiate malformed packets from correct packets there is a check which will compare timestamps between packets. The check is shown below.
+
+Within the ShimmerBluetooth class there is a variable called mEnableTimeStampAlignmentCheck which can be set to true which will do the following test:-
+
 ```
                 lower limit      upper limit    
                      |                |
 ---------------------------------------------> time
      |                        |  
 Time stamp 1             Time stamp 2
-
-
+```
+The implementation of this can be found in the ShimmerBluetooth class as shown below:-
+```
         /// <summary>
         /// This checks whether the time stamp has increased correctly
         /// </summary>
