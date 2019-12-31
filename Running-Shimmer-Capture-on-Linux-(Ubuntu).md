@@ -10,7 +10,7 @@ Open bluetooth manager and pair the Shimmer device
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Pairing_PT1.PNG)
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Pairing_PT2.PNG)
 
-Connect to the Shimmer device via Bluetooth Manager
+Connect to the Shimmer device Serial Port via Bluetooth Manager
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Bluetooth_Manager_Serial_Port.PNG)
 
 Once connected take note of the device serial port
