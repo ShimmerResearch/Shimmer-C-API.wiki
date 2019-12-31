@@ -19,7 +19,7 @@ Once connected take note of the device serial port
 Run the Shimmer Capture application using Mono, in this example the following mono version is being used
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Mono_Version.PNG)
 
-The command is sudo mono ShimmerCapturexxx.exe once the application launches set the com port and press the connect button
+The command is sudo mono ShimmerCapturexxx.exe. Once the application launches set the com port and press the connect button
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Shimmer_Capture_RFComm.PNG)
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Shimmer_Capture_Running.PNG)
 
