@@ -1,4 +1,6 @@
-Please use the branch .net Framework 3.5. Please get in touch with us if you face any technical difficulties/bugs. Only the follow projects are usable
+Please use the branch, https://github.com/ShimmerEngineering/Shimmer-C-API/tree/NET3.5
+
+Please get in touch with us if you face any technical difficulties/bugs. Only the following projects are usable
 - ShimmerAPI
 - ShimmerConsoleTest
 
