@@ -1,1 +1,1 @@
-Users can refer to 
+Users can refer to the following [branch](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/NET4.5) to continue using net 4.5
