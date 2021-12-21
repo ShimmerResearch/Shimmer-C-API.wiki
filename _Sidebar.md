@@ -1,2 +1,2 @@
-*Shimmer3
-*Verisense
+* Shimmer3
+* Verisense
