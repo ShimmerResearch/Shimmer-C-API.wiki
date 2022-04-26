@@ -16,3 +16,7 @@
 [API Structure](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-API-Structure)
 
 [Time Stamps](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Time-Stamps-(Verisense))
+
+[Readme](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE#readme)
+
+[Verisense BLE Demo App](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/VerisenseBLEDemoApp#readme)
