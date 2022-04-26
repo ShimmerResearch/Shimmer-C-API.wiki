@@ -1,4 +1,4 @@
-# C# Verisense API
+## C# Verisense API
 The C# Verisense API allows for Verisense data to be transferred directly to Windows/Android/iOS devices via a communication technology such as Bluetooth Low Energy.
 
 The purpose of the API is to reduce the development time of Shimmer developers on the Windows/Android/iOS operating system. The API’s object orientated design allows easy integration with other libraries (e.g. [32Feet](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/Shimmer32FeetAPI)).
