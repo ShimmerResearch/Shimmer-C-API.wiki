@@ -11,6 +11,8 @@
 [Running Shimmer Capture on Linux (Ubuntu)](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Running-Shimmer-Capture-on-Linux-(Ubuntu)---Shimmer3)
 
 # Verisense
+[General](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-General)
+
 [API Structure](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-API-Structure)
 
 [Time Stamps](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Time-Stamps-(Verisense))
