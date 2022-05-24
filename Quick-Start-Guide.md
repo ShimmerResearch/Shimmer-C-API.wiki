@@ -20,7 +20,7 @@
 
 ![image6](https://user-images.githubusercontent.com/87511087/169959849-56e43d1b-800a-4bfc-9d0e-3eecccf0fa4e.png)
 
-5. Pair the Verisense device through bluetooth settings
+5. Pair the Verisense device through bluetooth settings (the default pairing key is 123456)
 
 ![image8](https://user-images.githubusercontent.com/87511087/169963620-edb9aa59-5be6-43d5-97b2-ee071cdb9d91.png)
 
