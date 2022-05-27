@@ -15,6 +15,8 @@
 
 [Quick Start Guide](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Quick-Start-Guide)
 
+[Quick Start Guide For Linux](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Quick-Start-Guide-For-Linux)
+
 [API Structure](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-API-Structure)
 
 [Time Stamps](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Time-Stamps-(Verisense))
