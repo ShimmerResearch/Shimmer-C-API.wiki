@@ -4,7 +4,7 @@
 
 ![linux1](https://user-images.githubusercontent.com/87511087/170645417-b8dbaa54-bbc3-4cab-972a-8ad3c798504d.png)
 
-2. Install .NET if not installed yet
+2. Ensure .NET is installed, otherwise can refer to this [guide](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu) for how to install .NET
 
 3. Open ShimmerBLE/ShimmerBLEAPI/ShimmerBLEAPI.csproj and update PropertyChanged.Fody version from 2.6.0 to 3.4.0
 
