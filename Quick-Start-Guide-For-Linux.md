@@ -20,7 +20,7 @@
 
 ![linux3](https://user-images.githubusercontent.com/87511087/170646249-726f501b-16a2-4cff-b3ef-b3f8815fbc29.png)
 
-6. Run `dotnet run <uuid> DATA_SYNC` to sync the Verisense device
+6. Run `dotnet run <uuid> DATA_SYNC` to sync the Verisense device. You can get the uuid from the mac address e.g. the uuid is 00000000-0000-0000-0000-d02b463da2bb when the mac address is D0:2B:46:3D:A2:BB.
 
 ![data sync1](https://user-images.githubusercontent.com/87511087/170650433-f11225ca-b9d6-4ad9-8cf2-cce4ae59e573.png)
 
