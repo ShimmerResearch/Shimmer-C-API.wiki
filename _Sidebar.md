@@ -24,3 +24,5 @@
 [Readme](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE#readme)
 
 [Verisense BLE Demo App](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/VerisenseBLEDemoApp#readme)
+
+[Verisense Default Configurations](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-Default-Configurations)
