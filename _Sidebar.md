@@ -10,6 +10,8 @@
 
 [Running Shimmer Capture on Linux (Ubuntu)](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Running-Shimmer-Capture-on-Linux-(Ubuntu)---Shimmer3)
 
+[Shimmer3 CRC Support](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Shimmer3-CRC-Support)
+
 # Verisense
 [General](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-General)
 
