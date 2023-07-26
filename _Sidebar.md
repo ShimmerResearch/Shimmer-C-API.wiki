@@ -12,6 +12,8 @@
 
 [Shimmer3 CRC Support](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Shimmer3-CRC-Support)
 
+[Shimmer3 Baud Rate Support](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Baud-Rate-Support)
+
 # Verisense
 [General](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-General)
 
