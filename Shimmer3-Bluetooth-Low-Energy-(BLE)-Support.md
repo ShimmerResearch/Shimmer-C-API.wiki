@@ -1,0 +1,1 @@
+Newer Shimmer3 devices now come with a BLE radio. 
