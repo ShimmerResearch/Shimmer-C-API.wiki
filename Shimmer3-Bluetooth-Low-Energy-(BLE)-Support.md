@@ -6,7 +6,7 @@ After updating your firmware you will want to **pair the BLE device first**. Whe
 
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/2769fe73-ed40-439f-8483-8c85e8b10f40)
 
-_If the PC label does not show you will need to randomly pick one and check that it is a Bluetooth LE Device as shown below. Note that you will always have to pair the BLE device first_
+_If the PC label does not show you will need to randomly pick one and check that it is a Bluetooth LE Device as shown below. Note for the time being we do not advice pairing both BLE and Bluetooth classic at the same time_
 
 ![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/1646213d-0150-4642-8dd4-d79eddbbd226)
 
