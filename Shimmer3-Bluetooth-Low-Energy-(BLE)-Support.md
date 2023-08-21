@@ -13,3 +13,7 @@ _If the PC label does not show you will need to randomly pick one and check that
 
 Once that is done retrieve the mac address for said device. 
 ![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/818b124c-db18-41eb-affb-3a66aaf428fb)
+
+Repair the sensor should you see the following:-
+![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/79687ce5-ad81-4425-8ecd-c75e5ddb496b)
+
