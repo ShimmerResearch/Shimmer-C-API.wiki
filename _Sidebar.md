@@ -16,6 +16,8 @@
 
 [Shimmer3 BLE](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
 
+[BLE Vs. Bluetooth Classic](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Shimmer3-BLE-Vs.-Bluetooth-Classic)
+
 # Verisense
 [General](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Verisense-General)
 
