@@ -16,3 +16,5 @@ BLE | ECG (16bit) | 204.8 | 13 | 95%
 Classic | EMG (16bit) | 512  | 8 | 100%
 Classic | EMG (16bit) | 1024  | 8 | 100%
 Classic | ECG (16bit) | 1024  | 13 | 100%
+Classic | ECG (24bit) | 2048  | 17 | 80%
+Classic | ECG (24bit) | 1024  | 17 | 97%
