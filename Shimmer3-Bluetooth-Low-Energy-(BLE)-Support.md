@@ -1,6 +1,7 @@
+# Firmware
 Newer Shimmer3 devices now come with a BLE radio. We are slowly adding support to it. If this support is something you are looking for we suggest testing it out through the use of this FW version:-
 
-https://github.com/ShimmerResearch/shimmer3/releases/tag/LogAndStream_Shimmer3_BLE_v0.15.003
+https://github.com/ShimmerResearch/shimmer3/releases/tag/LogAndStream_Shimmer3_BLE_v0.16.002
 
 After updating your firmware you will want to **pair the BLE device first**. When pairing using windows, this is distinguishable by seeing the PC label as shown below. 
 
@@ -15,7 +16,14 @@ Once that is done retrieve the mac address for said device.
 
 ![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/818b124c-db18-41eb-affb-3a66aaf428fb)
 
-Repair the sensor should you see the following:-
+# Shimmer Capture
 
-![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/79687ce5-ad81-4425-8ecd-c75e5ddb496b)
+Using the mac address, shimmer capture can be used to make the BLE connection
+
+![image](https://github.com/ShimmerEngineering/Shimmer-C-API/assets/9572576/1324862a-416a-42cd-ae88-122492374b98)
+
+# Future Work
+
+We aim to get Xamarin supported (e.g. Android/iOS). Should there be any interest please contact support.
+
 
