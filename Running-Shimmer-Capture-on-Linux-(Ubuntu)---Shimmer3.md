@@ -23,4 +23,7 @@ The command is sudo mono ShimmerCapturexxx.exe. Once the application launches se
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Shimmer_Capture_RFComm.PNG)
 ![](https://github.com/ShimmerEngineering/Shimmer-C-API/blob/master/Resources/img/Shimmer_Capture_Running.PNG)
 
-
+Should you not have bluetooth manager the following command line tools can also help
+sudo bluetoothctl
+sudo killall rfcomm
+sudo rfcomm connect /dev/rfcomm0 20:16:10:24:29:77 1 &
