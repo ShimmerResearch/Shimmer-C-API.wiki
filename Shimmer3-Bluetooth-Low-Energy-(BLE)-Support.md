@@ -1,7 +1,7 @@
 # Firmware
 Newer Shimmer3 devices now come with a BLE radio. We are slowly adding support to it. If this support is something you are looking for we suggest testing it out through the use of this FW version:-
 
-https://github.com/ShimmerResearch/shimmer3/releases/tag/LogAndStream_Shimmer3_BLE_v0.16.002
+https://github.com/ShimmerResearch/shimmer3/releases/tag/LogAndStream_Shimmer3_BLE_v0.16.004
 
 After updating your firmware you will want to **pair the BLE device first**. When pairing using windows, this is distinguishable by seeing the PC label as shown below. 
 
