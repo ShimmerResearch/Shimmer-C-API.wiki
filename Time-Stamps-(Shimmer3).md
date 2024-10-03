@@ -7,7 +7,7 @@ For CAL, this is the timestamp from the device's internal clock in milliseconds.
 ### System Timestamp (ShimmerConfiguration.SignalNames.SYSTEM_TIMESTAMP)
 This is calculated from the following _FirstSystemTimeStampValue + calibratedTS_
 
-_Where:-_ 
+Where:-
 
 _FirstSystemTimeStampValue_ is (DateTime.UtcNow - UnixEpoch).TotalMilliseconds of the first packet received
 
