@@ -1,10 +1,10 @@
-### Timestamp (ShimmerConfiguration.SignalNames.TIMESTAMP)
+## Timestamp (ShimmerConfiguration.SignalNames.TIMESTAMP)
 For RAW, this is the timestamp from the device's internal clock.
 
-### Timestamp (ShimmerConfiguration.SignalNames.TIMESTAMP)
+## Timestamp (ShimmerConfiguration.SignalNames.TIMESTAMP)
 For CAL, this is the timestamp from the device's internal clock in milliseconds. The first packet starts at 0ms.
 
-### System Timestamp (ShimmerConfiguration.SignalNames.SYSTEM_TIMESTAMP)
+## System Timestamp (ShimmerConfiguration.SignalNames.SYSTEM_TIMESTAMP)
 This is calculated from the following _FirstSystemTimeStampValue + calibratedTS_
 
 Where:-
