@@ -8,6 +8,9 @@ Pairing via 1234 key is no longer required for the Shimmer3R. As part of the con
 # Comport Retrieval
 ![image](https://github.com/user-attachments/assets/8df66567-e139-4d45-ae2f-935f5a137bb7)
 
+# Sensors
+There is a 200G (High G) Accel and a Wide Range Magnetometer that can be enabled now via Shimmer Capture when using Shimmer3R devices that support it.
+
 # Code
 There is no change in classes when using the Shimmer3R, you can continue to use ShimmerLogAndStreamSystemSerialPort.class to connect
 ```
