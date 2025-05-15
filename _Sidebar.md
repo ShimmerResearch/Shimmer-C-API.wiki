@@ -1,4 +1,5 @@
 # Shimmer3R
+[Integration Notes](https://github.com/ShimmerEngineering/Shimmer-C-API/wiki/Shimmer3R-Integration-Notes)
 
 # Shimmer3
 
